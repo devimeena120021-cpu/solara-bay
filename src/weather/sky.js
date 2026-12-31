@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 
 export function createCoastalSky(scene) {
-  const sunDirection = new THREE.Vector3(0.08, 0.145, -0.986).normalize();
+  const sunDirection = new THREE.Vector3(-0.34, 0.13, -0.93).normalize();
 
   const skyGeo = new THREE.SphereGeometry(520, 32, 20);
   const skyMat = new THREE.ShaderMaterial({
@@ -82,11 +82,11 @@ export function createCoastalSky(scene) {
   scene.add(sunLight);
 
   // Cool twilight sky + warm sand bounce
-  const hemiLight = new THREE.HemisphereLight('#6b88d6', '#7d4d42', 0.95);
+  const hemiLight = new THREE.HemisphereLight('#8aa4eb', '#a66b5c', 1.38);
   scene.add(hemiLight);
 
   // Subtle rim fill from ocean side so car body pops cleanly
-  const rimLight = new THREE.DirectionalLight('#4ad0e8', 0.55);
+  const rimLight = new THREE.DirectionalLight('#64dcf0', 0.9);
   rimLight.position.set(-40, 22, 35);
   scene.add(rimLight);
 

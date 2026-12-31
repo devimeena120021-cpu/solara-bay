@@ -290,7 +290,7 @@ export function createCoastalScene(scene) {
     worldGroup.add(bulb);
   }
 
-  // Hero showcase car parked smoothly in the coastal lane
+  // Hero showcase car parked smoothly facing down the boulevard toward sunset
   const showcaseCar = createPrototypeSportsCar();
   showcaseCar.position.set(-2.6, 0.02, 2.5);
   showcaseCar.rotation.y = 0.08;

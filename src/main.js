@@ -66,10 +66,10 @@ async function bootstrap() {
   hud.setPhysicsStatus(physicsOk);
 
   // Camera orbit state around the parked 1980s coastal sports car
-  const focusTarget = new THREE.Vector3(-2.6, 1.05, 1.8);
-  let camYaw = 0.56;
-  let camPitch = 0.14;
-  let camDist = 9.6;
+  const focusTarget = new THREE.Vector3(-3.2, 1.15, 0.8);
+  let camYaw = 0.42;
+  let camPitch = 0.12;
+  let camDist = 8.4;
 
   // Touch & pointer drag + pinch-zoom controls
   let isDragging = false;
