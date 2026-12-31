@@ -1,0 +1,11 @@
+{
+  "appId": "com.solarabay.game",
+  "appName": "Solara Bay",
+  "webDir": "dist",
+  "backgroundColor": "#0d1528",
+  "android": {
+    "backgroundColor": "#0d1528",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": true
+  }
+}
